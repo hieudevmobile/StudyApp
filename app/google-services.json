@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "428828911298",
+    "firebase_url": "https://btl-app-92c7a-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "btl-app-92c7a",
+    "storage_bucket": "btl-app-92c7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:428828911298:android:30fe4ff9b614709e273d5b",
+        "android_client_info": {
+          "package_name": "com.example.workandstudy_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "428828911298-oaun0e8ngtjdcoiihf8ug4iip0obmp5g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.workandstudy_app",
+            "certificate_hash": "8d17fdc5f250462f633225b4519a517c3d2b3ec0"
+          }
+        },
+        {
+          "client_id": "428828911298-0cp6204723i7hs8kojouama0dhae04jt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJir1yYe95V_e_v7UoPBIrOJmd2GOoKSY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "428828911298-0cp6204723i7hs8kojouama0dhae04jt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
